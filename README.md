@@ -39,7 +39,7 @@ pip install openpyxl
 ```
 Usage
 1. Test a single server ```bash
-Bashpython ntp_burst.py --target time.google.com:123 --attempts 30 --sleep 0.2 --verbose ```
+Bashpython ntpchecker.py --target time.google.com:123 --attempts 30 --sleep 0.2 --verbose ```
 2. Bulk testing from a file (recommended) 
 ```bash
 Bash> python ntpchecker.py --targets ntp-servers.txt --out-dir results --formats json,txt,csv --prefix ntp-audit-2026
